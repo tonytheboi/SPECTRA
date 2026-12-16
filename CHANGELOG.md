@@ -2,6 +2,16 @@
 
 Download the jar from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.11.0
+
+**New**
+- 10 new emotes: Facepalm, Shrug, Salute, Think, Yes, No, Victory, Propose, Guitar and Zombie.
+- The emote wheel grows to fit every emote, and shrinks on small screens.
+
+**Faster**
+- Color grading is lighter: it no longer goes through Minecraft's post effects, which made the game wait for the graphics card every frame.
+- Pop chams costs nothing when no copy is showing.
+
 ## 0.10.0
 
 **New**
