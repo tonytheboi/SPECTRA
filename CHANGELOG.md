@@ -2,6 +2,27 @@
 
 Download the jar from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.10.0
+
+**New**
+- Realistic drops: items lie flat on the ground instead of floating and spinning.
+- Pop chams: a see-through copy of a player fades out where their totem popped. Walls still hide it.
+- Custom fire: color, opacity and size of the flames on your screen.
+- Armor: hide your own armor in your inventory or in third person, and give armor its own glint color.
+- Potion list in the Info panel: effect icons, time bars, and a blink when an effect is about to end.
+- An admin role with its own logo color.
+- Edit button in the middle of the emote wheel.
+- Your version now shows at the top of About.
+- Wavey Capes now waves SPECTRA capes too.
+
+**Changes**
+- Each category in the menu is one button that opens to show its mods.
+- Hands moved into Fights.
+- Menu style moved to Theme.
+
+**Fixes**
+- Totem particle opacity now works.
+
 ## 0.9.0
 
 **New visuals**
