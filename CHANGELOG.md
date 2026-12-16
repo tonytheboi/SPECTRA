@@ -7,6 +7,10 @@ Download the jar from the latest release. SPECTRA 0.8.3 and newer update themsel
 **New**
 - 10 new emotes: Facepalm, Shrug, Salute, Think, Yes, No, Victory, Propose, Guitar and Zombie.
 - The emote wheel grows to fit every emote, and shrinks on small screens.
+- Totem pop animation opacity: make the totem that flies across your screen see-through (Totem panel → Animation opacity).
+
+**Changed**
+- Ready-made looks that change different things can be on together, like Dot and Bold on the crosshair. Click a look again to turn it off.
 
 **Faster**
 - Color grading is lighter: it no longer goes through Minecraft's post effects, which made the game wait for the graphics card every frame.
