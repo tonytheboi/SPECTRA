@@ -1,6 +1,19 @@
 # SPECTRA changelog
 
-Download the jar from the latest release. SPECTRA 0.8.3 and newer update themselves.
+Download the jar for your Minecraft version from the latest release. SPECTRA 0.8.3 and newer update themselves.
+
+## 0.12.0
+
+**New**
+- SPECTRA runs on Minecraft 1.21.11, 26.1 (also 26.1.1 and 26.1.2) and 26.2. Every feature works on all of them.
+- Each release has one jar per Minecraft version: `spectra-0.12.0+mc1.21.11.jar`, `spectra-0.12.0+mc26.1.jar` and `spectra-0.12.0+mc26.2.jar`.
+- Picked the wrong jar? SPECTRA stays off instead of crashing, downloads the jar for your Minecraft and puts it in place when you close the game. Restart to use it.
+
+**Changed**
+- Updates download the jar for the Minecraft version you play.
+
+**Known**
+- On 26.1 and 26.2, the HUD preview on the title screen shows item icons only after you have joined a world once. Minecraft does not load items before that.
 
 ## 0.11.0
 
