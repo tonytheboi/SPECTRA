@@ -2,6 +2,16 @@
 
 Download the jar for your Minecraft version from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.13.1
+
+**Changed**
+- Wardrobe, Settings, Shop and Lyrics use the same top bar as Modules, with Search and Close. Switching tabs no longer changes the bar.
+- Searching from any screen jumps to Modules with your search.
+- The Wardrobe lists SPECTRA's emotes. Click one to put it on the emote wheel or take it off.
+
+**Fixed**
+- "Coming soon" on Wardrobe cards no longer gets cut off.
+
 ## 0.13.0
 
 **New**
