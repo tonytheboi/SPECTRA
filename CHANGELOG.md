@@ -2,6 +2,27 @@
 
 Download the jar for your Minecraft version from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.13.0
+
+**New**
+- New top bar: Modules, Wardrobe, Profiles, Settings, Discord and Edit HUD.
+- Wardrobe: pick your hat, cape and wings with a live preview of your player.
+- Shop and Prisms: earn Prisms by playing and spend them on cosmetics.
+- Lyrics card for the song you're playing.
+- Capes move with physics.
+- HUD widgets (Counter, Armor, FPS, Ping, Coords, Effects) each have their own card in Modules.
+
+**Changed**
+- Every screen uses the new look: Manrope font, darker glass panels and softer corners. Your theme switches once; the old look is still a preset in Theme.
+- Text on the new screens is sharp at every menu size.
+
+**Faster**
+- Cape physics skips players without a cape.
+- Album covers load in the background, so song changes don't stutter.
+
+**Known**
+- 0.13.0 is for Minecraft 1.21.11 only. On 26.1 and 26.2, stay on 0.12.0.
+
 ## 0.12.0
 
 **New**
