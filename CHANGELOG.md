@@ -2,6 +2,34 @@
 
 Download the jar for your Minecraft version from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.14.0
+
+**New**
+- Modules page: every module in one place, with categories, search, sorting and a switch on each card.
+- Cursors and cursor trails in the Wardrobe: 9 cursors, 8 trails, colors and sizes. You can also use your own PNGs as cursors.
+- Hand swing: 6 styles or no swing, with movement and rotation sliders.
+- Motion blur that keeps your HUD sharp.
+- Totem Pops: counts your pops and those of players near you. Turn it on under Screen, then place it with Edit HUD.
+
+**Changed**
+- Menus are sharper, and Wardrobe and Settings match the other SPECTRA pages.
+- Your theme now also colors Wardrobe, Settings, Shop and Lyrics.
+- New Wardrobe icons, with one for each hat and pair of wings.
+- Armor is one card under Screen.
+- Armor and item glint go up to 300%.
+
+**Faster**
+- The Color module costs less FPS.
+- SPECTRA no longer turns off Polydium's faster particle drawing.
+
+**Fixed**
+- One unreadable value no longer resets your wardrobe, lyrics and shop settings. SPECTRA also backs up your settings before each update.
+- Wavy capes: off now means SPECTRA capes hang still, also with BetterCloaks. If yours stopped waving, turn it on in Settings > Cosmetics.
+- Wardrobe text is centered.
+
+**Known**
+- 0.14.0 is for Minecraft 1.21.11 only. On 26.1 and 26.2, stay on 0.12.0.
+
 ## 0.13.1
 
 **Changed**
