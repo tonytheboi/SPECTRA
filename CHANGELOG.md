@@ -2,6 +2,34 @@
 
 Download the jar for your Minecraft version from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.15.0
+
+**New**
+- Now for Minecraft 1.21.11, 26.1 and 26.2.
+- Clothes: jackets, a hoodie, tees, baggy jeans, a bone leg and a robot leg.
+- Seven hats, Headless included, and five new animated capes.
+- Pets that follow you, trails behind you and 12 hit effects. Everything is in the Shop.
+- Dress other players: players without SPECTRA wear your outfit, on your screen only. Turn it on in the Wardrobe.
+- Reach Dome: a dome around players that turns green when you can hit them. It's off by default, under Fights. Check your server's rules before using it.
+- Pop chams: a glowing ghost that rises and fades, in three styles.
+- Your Prisms, cosmetics and outfit are the same on all your PCs.
+
+**Changed**
+- Lyrics, by NotZorba, is now a card under Screen. Inventory moved there too.
+- Cursor trail size and length go down to 10%.
+
+**Faster**
+- SPECTRA asks its server for player logos much less often.
+
+**Fixed**
+- The SPECTRA logo only shows next to players who have SPECTRA open.
+- Elytras with a Shop cape are wing-shaped again.
+- The effects display also shows effects from custom server items.
+
+**Known**
+- Pets, trails, hit effects, clothes, Shop hats and Shop capes only show on your own screen.
+- Offline accounts can't prove who they are, so their Prisms stay on one PC.
+
 ## 0.14.0
 
 **New**
