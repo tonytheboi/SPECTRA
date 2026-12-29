@@ -2,6 +2,13 @@
 
 Download the jar for your Minecraft version from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.16.2
+
+**New**
+- Other players with SPECTRA now see your Shop capes, hats, tops, bottoms, pets and trails, and you see theirs. Both of you need 0.16.2.
+- You choose who sees them in Settings › Cosmetics › All cosmetics. On "Only me" or "Nobody" nothing is shown to others, and you don't see theirs.
+- Hit effects still show only for you.
+
 ## 0.16.1
 
 **New**
