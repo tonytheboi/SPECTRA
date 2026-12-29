@@ -2,6 +2,17 @@
 
 Download the jar for your Minecraft version from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.16.1
+
+**New**
+- The on-screen inventory and Themes are one module now: Modules › Inventory & Themes. Switch the on-screen inventory on, resize it and theme it on the same page. Your settings carry over.
+- Opacity slider for themes, so the game can show through. Items always stay solid.
+- The SPECTRA theme has the glowing SPECTRA logo in it.
+
+**Fixed**
+- Clicking a theme did nothing. Every theme can be picked again for your inventory, hotbar and on-screen inventory.
+- A theme's animation could freeze after switching between themes.
+
 ## 0.16.0
 
 **New**
