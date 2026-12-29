@@ -2,6 +2,41 @@
 
 Download the jar for your Minecraft version from the latest release. SPECTRA 0.8.3 and newer update themselves.
 
+## 0.16.0
+
+**New**
+- Five dances on the emote wheel: Hold This L, Luxe Bounce, Citrus Justice, Billy Bop and Switchway.
+- Luxe Bounce puts you on the roof of a two-tone luxury SUV, and you bounce with it.
+- Arms and legs bend at the elbows and knees while you dance, together with your clothes and armor.
+- SPECTRA players near you see your emotes, and you see theirs.
+- Every top, bottom, hat and pair of wings is a new 3D model: three jackets, four hoodies, wide baggy jeans, a skeleton leg and a robot leg.
+- Sweatpants.
+- 24 animated themes for your inventory, hotbar and on-screen inventory. Mix them however you like in Modules › Themes.
+- On-screen inventory: the three rows of your inventory without opening it.
+- The song card shows the time, with back, pause and skip.
+- Totem pops in five styles: Glass, Pixel, Ember, Petal and Rewind.
+- Pick your own colors and size for hit effects.
+- Processor boost (Settings › General): keeps Minecraft on one half of your processor. About 5% more FPS in our test on a Ryzen 9 3950X. Off by default, and it only shows on Windows PCs with a processor that has two big halves.
+- Reset the totem pop counter with a button in its options or a key you pick.
+- Animated capes for the Owner, Admins and Staff.
+
+**Changed**
+- The emote wheel is now the five dances plus Wave, Clap, Point, Sit, Yes and No. The other old emotes are gone.
+- All icons are redrawn, and the Shop and Wardrobe show clothes, hats and wings in 3D.
+- Cosmetics stack: capes go over jackets, wings over capes, and hats over helmets.
+- Cash is realistic paper money that bends and flutters down. Bloom has more detail and is shorter.
+- Hit effects only show on players and mobs, and follow whoever you hit.
+- The Mod menu is now the standard menu. You can change it back in Settings.
+- The update alert has an X. It stays away until an even newer version is out.
+- Clothes you already bought turn into the new ones.
+
+**Fixed**
+- Less work for the game when nobody dances and when totems pop far away or behind you.
+- Hats fit the head, and hoods no longer poke through capes.
+- The last preset is no longer cut off.
+- The dock fits the window, and Inventory is only under Screen.
+- Clothes and pets are lighter to draw, and your own pet is skipped while it is out of view.
+
 ## 0.15.0
 
 **New**
